@@ -7,7 +7,9 @@ Hack the planet.
 - [wipEout remix](https://github.com/cyberiainteraktiv/wipeout-remix) - Hybrid Wipeout/2097/64/3 engine with modern QoL features, based off of wipeout-rewrite by PhobosLab.
 - Survival Engine - Open-source (100% a concept as of right now, no functional code is in this repository!)
 
-## Xbox
+## Xbox (NXDK)
 - [MotokoX](https://github.com/cyberiainteraktiv/MotokoX) - Oni (2001)
-- [wipEoutX](https://github.com/cyberiainteraktiv/wipEoutX) - Wipeout/2097/64 port based on wipEout-remix
+- [wipEoutX](https://github.com/cyberiainteraktiv/wipEoutX) - Wipeout/2097/64 (based on [wipEout-remix](https://github.com/cyberiainteraktiv/wipeout-remix))
+- [Descent3X](https://github.com/cyberiainteraktiv/Descent3X) - Descent 3 (1999)
+- [ForsakeNXDK](https://github.com/cyberiainteraktiv/forsakenxdk) - Forsaken (1998)
 - [GeometryX](https://github.com/cyberiainteraktiv/GeometryX) - OpenGW (Geometry Wars)
