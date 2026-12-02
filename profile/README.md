@@ -1,5 +1,5 @@
 # CYBERIA:INTERAKTIV
-Video game porting, research and development studio focused on older hardware and open-source development libraries, founded by Rachel Bartmoss ([@faithvoid](https://github.com/faithvoid))
+Video game software/hardware research and development studio focused on older consoles and open-source development libraries, founded by Rachel Bartmoss ([@faithvoid](https://github.com/faithvoid))
 
 Hack the planet.
 
