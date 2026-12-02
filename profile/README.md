@@ -13,3 +13,7 @@ Hack the planet.
 - [Descent3X](https://github.com/cyberiainteraktiv/Descent3X) - Descent 3 (1999)
 - [ForsakeNXDK](https://github.com/cyberiainteraktiv/forsakenxdk) - Forsaken (1998)
 - [GeometryX](https://github.com/cyberiainteraktiv/GeometryX) - OpenGW (Geometry Wars)
+
+## Nintendo Switch (libNX)
+- [OpenArenaNX](https://github.com/cyberiainteraktiv/OpenArenaNX) - OpenArena / Quake III Arena
+- [VoyagerNX](https://github.com/cyberiainteraktiv/VoyagerNX) - Star Trek Voyager: Elite Force - Holomatch
