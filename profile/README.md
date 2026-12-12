@@ -3,9 +3,12 @@ Video game software/hardware research and development studio focused on older co
 
 Hack the planet.
 
+## Hardware
+- [OGX-Cyberia](https://github.com/cyberiainteraktiv/OGX-Cyberia) - A fork of OGX-Mini with OG Xbox Lightgun and 360 Rock Band guitar/keyboard emulation support, as well as future Communicator/Video Camera support.
+
 ## Game Engines
 - [wipEout remix](https://github.com/cyberiainteraktiv/wipeout-remix) - Hybrid Wipeout/2097/64/3 engine with modern QoL features, based off of wipeout-rewrite by PhobosLab.
-- Survival Engine - Open-source (100% a concept as of right now, no functional code is in this repository!)
+- [survival engine](https://github.com/cyberiainteraktiv/survival-engine) - Open-source survival horror engine in C (100% a concept as of right now, no functional code is in this repository!)
 
 ## Xbox (NXDK)
 - [MotokoX](https://github.com/cyberiainteraktiv/MotokoX) - Oni (2001)
